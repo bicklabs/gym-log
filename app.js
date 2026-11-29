@@ -439,16 +439,16 @@ function viewSettings() {
 
 /* ======================= render + events ======================= */
 function render(top = false) {
-  const y = window.scrollY;
+  const box = $('#app'), y = box.scrollTop;
   let html;
   if (ui.sub === 'workout' && S.draft) html = viewWorkout();
   else if (ui.sub === 'plan') html = viewPlan();
   else if (ui.sub === 'settings') html = viewSettings();
   else { ui.sub = null; html = { today: viewToday, lift: viewLift, cardio: viewCardio, body: viewBody, fuel: viewFuel }[ui.tab](); }
   document.body.dataset.sub = ui.sub || '';
-  $('#app').innerHTML = html;
+  box.innerHTML = html;
   document.querySelectorAll('#nav button').forEach(b => b.classList.toggle('on', !ui.sub && b.dataset.v === ui.tab));
-  window.scrollTo(0, top ? 0 : y);
+  box.scrollTop = top ? 0 : y;
 }
 const num = id => parseFloat(String($(id)?.value ?? '').replace(',', '.'));
 
