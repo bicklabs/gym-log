@@ -1,5 +1,5 @@
 // Offline cache. Bump VERSION whenever you change app files so phones pick up the update.
-const VERSION = 'gym-v1';
+const VERSION = 'gym-v2';
 const FILES = ['./', './index.html', './style.css', './app.js', './manifest.webmanifest',
   './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png'];
 
