@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f1113">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Gym">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<title>Gym Log</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app"></main>
+<nav id="nav" aria-label="Main">
+  <button data-act="tab" data-v="today" aria-label="Today">
+    <svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg><span>Today</span>
+  </button>
+  <button data-act="tab" data-v="lift" aria-label="Lifting">
+    <svg viewBox="0 0 24 24"><path d="M2.5 12h19M5 8v8M8 6v12M16 6v12M19 8v8"/></svg><span>Lifting</span>
+  </button>
+  <button data-act="tab" data-v="cardio" aria-label="Cardio">
+    <svg viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg><span>Cardio</span>
+  </button>
+  <button data-act="tab" data-v="body" aria-label="Weight">
+    <svg viewBox="0 0 24 24"><path d="M5.5 20.5h13l-1.700-11h-9.600z"/><path d="M9.500 9.500a2.500 2.500 0 1 1 5 0"/></svg><span>Weight</span>
+  </button>
+  <button data-act="tab" data-v="fuel" aria-label="Water and protein">
+    <svg viewBox="0 0 24 24"><path d="M12 3.5s6 6.2 6 10.5a6 6 0 0 1-12 0c0-4.300 6-10.500 6-10.500z"/></svg><span>Fuel</span>
+  </button>
+</nav>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
